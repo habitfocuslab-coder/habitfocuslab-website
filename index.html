@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HabitFocusLab | Small Steps. Stronger Life.</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#10131c;color:#f5f5f5;line-height:1.6}
+header,main,footer{max-width:1000px;margin:auto;padding:25px}
+header{display:flex;justify-content:space-between;align-items:center}
+h1{font-size:clamp(35px,7vw,58px);line-height:1.1}
+.hero{padding:65px 25px;text-align:center}
+.hero p{color:#c2c5d0;font-size:18px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#202638;padding:24px;border-radius:14px}
+a.button{display:inline-block;background:#e8b85c;color:#171717;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:bold}
+footer{text-align:center;color:#aeb3c0}
+button{padding:9px;border-radius:8px;cursor:pointer}
+body.light{background:#f5f5f5;color:#171717}
+body.light .card{background:#fff}
+body.light .hero p{color:#555}
+</style>
+</head>
+<body>
+<header>
+<strong>HabitFocusLab</strong>
+<button onclick="document.body.classList.toggle('light')">Light / Dark</button>
+</header>
+<main>
+<section class="hero">
+<h1>Small Steps.<br>Stronger Life.</h1>
+<p>Practical digital tools to help you build better habits, manage money and create a more intentional life.</p>
+<a class="button" href="#products">Explore Products</a>
+</section>
+<h2 id="products">Explore our digital guides</h2>
+<section class="products">
+<div class="card">
+<h3>Payday Money Planner</h3>
+<p>Give every paycheck a plan. Organize bills, spending, debt and savings.</p>
+<a class="button" href="https://habitfocuslab.gumroad.com/l/jjujtg">Get the Planner</a>
+</div>
+<div class="card">
+<h3>The Unseen Distance</h3>
+<p>A thoughtful guide to understanding emotional distance and connection.</p>
+<a class="button" href="https://habitfocuslab.gumroad.com/l/pmchy">Explore the Guide</a>
+</div>
+<div class="card">
+<h3>More from HabitFocusLab</h3>
+<p>Discover practical resources for everyday life and personal growth.</p>
+<a class="button" href="https://habitfocuslab.gumroad.com/">Visit Gumroad</a>
+</div>
+</section>
+</main>
+<footer>© 2026 HabitFocusLab. All rights reserved.</footer>
+</body>
+</html>
